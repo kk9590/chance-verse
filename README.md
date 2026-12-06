@@ -2,7 +2,7 @@
 
 An interactive, cut-up / collage poetry web generator built with vanilla HTML, CSS, and JavaScript.
 
-🔗 **Live Demo:** (https://kk9590.github.io/chance-verse/)  
+🔗 **Live Demo:** https://kk9590.github.io/chance-verse/
 📊 **Related Data Analysis Project:** [chance-verse-behavior-analysis](https://github.com/kk9590/chance-verse-behavior-analysis)
 
 > *Note: The built-in lexicon generates poems in Chinese, while the interface controls (`GO`, `SET`, `SAVE`) are in English. Feel free to click **GO** and click on word tiles to test the locking and regeneration mechanics.*
